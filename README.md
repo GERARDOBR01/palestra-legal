@@ -1,4 +1,5 @@
-# Palestra: páginas públicas
+# palestra-legal
 
-La política de privacidad, la página para borrar tu cuenta sin la app y la de cuenta confirmada.
-Publicadas en https://gerardobr01.github.io/palestra-legal/. Contacto: palestra.dev@gmail.com
+Palestra ahora se llama **Pankra**. Las páginas legales se mudaron a
+https://gerardobr01.github.io/pankra/legal/ (repo `GERARDOBR01/pankra`). Aquí solo quedan redirecciones para los
+enlaces de antes, que conservan lo que traen después de `#`.
